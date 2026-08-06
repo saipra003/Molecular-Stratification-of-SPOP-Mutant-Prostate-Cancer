@@ -23,9 +23,6 @@ BiocManager::install(c(
 ))
 ```
 
-`biomaRt` (Ensembl → HGNC mapping) and `clusterProfiler`'s KEGG queries require
-network access.
-
 ## License
 
 Released under the MIT License — see [LICENSE](LICENSE).
